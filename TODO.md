@@ -1,0 +1,4 @@
+- [ ] Create .env.local with VITE_GEMINI_API_KEY
+- [ ] Create .env.example with placeholder
+- [ ] Update geminiService.ts to use import.meta.env.VITE_GEMINI_API_KEY
+- [ ] Update README.md with new API key setup instructions
